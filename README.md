@@ -5492,5 +5492,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/rthivisha">
+                    <img src="https://avatars.githubusercontent.com/u/231373352?v=4" width="100px;"
+                       alt="Thivisha" />
+                    <br/>
+                    <sub>
+                        <b>Thivisha</b>
+                    </sub>
+                </a>
+            </td>            
     </tbody>
 </table>
